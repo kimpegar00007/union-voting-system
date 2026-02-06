@@ -1,0 +1,60 @@
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*~
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+.project
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# PHP
+*.log
+composer.phar
+vendor/
+
+# Database
+*.sql.gz
+*.sql.zip
+
+# Uploaded Files
+uploads/candidates/*.jpg
+uploads/candidates/*.jpeg
+uploads/candidates/*.png
+uploads/candidates/*.gif
+!uploads/candidates/.gitkeep
+
+# Configuration Files (if containing sensitive data)
+# Uncomment if you have sensitive config
+# config/database.php
+
+# Temporary Files
+*.tmp
+*.bak
+*.cache
+
+# User-specific files
+users.txt
+
+# Session Files
+sessions/
+
+# Backup Files
+backup/
+*.backup
+
+# Environment Files
+.env
+.env.local
+.env.*.local
